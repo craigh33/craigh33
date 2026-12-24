@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Craig Hutcheon&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 25, Total Commits  (last year) : 293, Total PRs: 200, Total Issues: 33, Contributed to (last year): 2</desc>
+        <desc id="descId">Total Stars Earned: 25, Total Commits  (last year) : 293, Total PRs: 202, Total Issues: 33, Contributed to (last year): 2</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 90.24705790234567;
+        stroke-dashoffset: 90.13967413194369;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >200</text>
+      >202</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
